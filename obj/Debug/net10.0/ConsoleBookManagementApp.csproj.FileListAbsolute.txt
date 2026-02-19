@@ -1,0 +1,14 @@
+/Users/maria/Projects/ConsoleBookManagementApp/bin/Debug/net10.0/ConsoleBookManagementApp
+/Users/maria/Projects/ConsoleBookManagementApp/bin/Debug/net10.0/ConsoleBookManagementApp.deps.json
+/Users/maria/Projects/ConsoleBookManagementApp/bin/Debug/net10.0/ConsoleBookManagementApp.runtimeconfig.json
+/Users/maria/Projects/ConsoleBookManagementApp/bin/Debug/net10.0/ConsoleBookManagementApp.dll
+/Users/maria/Projects/ConsoleBookManagementApp/bin/Debug/net10.0/ConsoleBookManagementApp.pdb
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/ConsoleBookManagementApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/ConsoleBookManagementApp.AssemblyInfoInputs.cache
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/ConsoleBookManagementApp.AssemblyInfo.cs
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/ConsoleBookManagementApp.csproj.CoreCompileInputs.cache
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/ConsoleBookManagementApp.dll
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/refint/ConsoleBookManagementApp.dll
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/ConsoleBookManagementApp.pdb
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/ConsoleBookManagementApp.genruntimeconfig.cache
+/Users/maria/Projects/ConsoleBookManagementApp/obj/Debug/net10.0/ref/ConsoleBookManagementApp.dll
